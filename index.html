@@ -456,6 +456,8 @@ body.sp-dragging .sp-door{border-color:#e74c3c;background:rgba(231,76,60,.08);tr
 .pa-b1 b{background-image:linear-gradient(180deg,#8a6200,#5a3f00);font-size:84px}
 .pa-b2 b{background-image:linear-gradient(180deg,#6f767e,#454b52)}
 .pa-b3 b{background-image:linear-gradient(180deg,#7a4314,#4f2a0a);font-size:54px}
+.pa-b.pa-tie{border-radius:0}.pa-c:nth-child(2) .pa-b.pa-tie{border-top-left-radius:10px}.pa-c:nth-child(4) .pa-b.pa-tie{border-top-right-radius:10px}
+.pa-tie:after{content:"EX ÆQUO";position:absolute;top:6px;left:50%;transform:translateX(-50%);font:800 10px Inter,sans-serif;letter-spacing:.12em;color:rgba(0,0,0,.45);white-space:nowrap}
 .pa-floor{height:10px;background:linear-gradient(180deg,#3a2c20,#1a1512);border-radius:0 0 8px 8px;box-shadow:0 8px 18px rgba(0,0,0,.5)}
 .pa-mv{display:grid;grid-template-columns:1fr 1.18fr 1fr;margin-top:8px;text-align:center}.pa-mv .mv{font-size:12px}
 .avr .avs{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden}.avs svg{display:block;width:100%;height:100%}
@@ -1360,14 +1362,16 @@ function vClass(){
 function podiumHTML(top,showMv,RK){
   if(!top.length) return "";
   const short=n=>esc(String(n).replace(/\s*\(démo\)/i,""));
-  const col=(id,rank)=>{if(!id) return `<div class="pa-c pa-${rank}"></div>`;
+  const col=(id,pos)=>{if(!id) return `<div class="pa-c pa-${pos}"></div>`;
+    /* ex aequo : même marche (hauteur, couleur, couronne) que le rang réel */
+    const rank=Math.min(3,RK&&RK.rank[id]?RK.rank[id]:pos), tie=!!(RK&&RK.tie[id]);
     const s=st[id], b=showMv&&MOVE_TID&&s.byT[MOVE_TID];
     return `<div class="pa-c pa-${rank}" onclick="go({v:'joueur',id:'${id}'})">
       ${rank===1?`<svg class="pa-crown" width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><path d="M2 18 L4 5 L10 11 L15 2 L20 11 L26 5 L28 18 Z" fill="#ffcf3f" stroke="#fff1b8" stroke-width="1.2" stroke-linejoin="round"/></svg>`:""}
       ${avatarHTML(id,rank===1?74:58,"pa-ring"+rank)}
       <div class="pa-n">${short(players[id].name)}</div>${lvlChip(id)?`<div class="pa-l"><span>${lvlTitle(playerLvl(id))}</span></div>`:""}
       <div class="pa-p">${s.pts} pts${b?` <span class="mv ${b.total>0?"up":b.total<0?"dn":""}">(${b.total>0?"+":""}${b.total})</span>`:""}</div>
-      <div class="pa-b pa-b${rank}"><b>${RK&&RK.rank[id]?rkLab(RK.rank[id],RK.tie[id]):rank}</b></div></div>`};
+      <div class="pa-b pa-b${rank} ${tie?"pa-tie":""}"><b>${rank}</b></div></div>`};
   const mvc=id=>{if(!id||!showMv)return "<span></span>";const mv=RANKMOVE[id];return mv==="new"?`<span class="mv new">nouveau</span>`:mv>0?`<span class="mv up">▲ +${mv}</span>`:mv<0?`<span class="mv dn">▼ ${mv}</span>`:`<span class="mv" style="color:var(--mut)">=</span>`};
   return `<div class="pa"><div class="pa-beam" aria-hidden="true"></div>${col(top[1],2)}${col(top[0],1)}${col(top[2],3)}</div><div class="pa-floor"></div>
   ${showMv?`<div class="pa-mv">${mvc(top[1])}${mvc(top[0])}${mvc(top[2])}</div>`:""}<div style="height:12px"></div>`;
