@@ -443,7 +443,7 @@ body.sp-dragging .sp-door{border-color:#e74c3c;background:rgba(231,76,60,.08);tr
 .pa-ring1{background:conic-gradient(#fff1b8,#ffcf3f,#b8860b,#ffcf3f,#fff1b8);box-shadow:0 0 26px rgba(255,207,63,.45)}
 .pa-ring2{background:conic-gradient(#fff,#cfd4da,#7d8590,#cfd4da,#fff)}
 .pa-ring3{background:conic-gradient(#ffd2a8,#cd7f32,#7a4515,#cd7f32,#ffd2a8)}
-.pa-n{font:700 15px/1.1 Oswald,Inter,sans-serif;text-transform:uppercase;letter-spacing:.3px;text-align:center;color:#fff;max-width:100%;padding:0 2px;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pa-n{font:700 15px/1.15 Oswald,Inter,sans-serif;text-transform:uppercase;letter-spacing:.3px;text-align:center;color:#fff;max-width:100%;width:100%;padding:0 2px;white-space:nowrap;overflow:hidden;text-overflow:clip;box-sizing:border-box}
 .pa-1 .pa-n{font-size:18px}
 .pa-p{font:600 13px Inter,sans-serif;margin:2px 0 8px;text-align:center}.pa-s{font-size:10.5px;color:var(--mut);text-align:center;line-height:1.3;margin-bottom:8px}.pa-p .mv{font-size:11.5px}
 .pa-1 .pa-p{color:#ffd66b}.pa-2 .pa-p{color:#e2e5ea}.pa-3 .pa-p{color:#e9a86b}
@@ -456,8 +456,7 @@ body.sp-dragging .sp-door{border-color:#e74c3c;background:rgba(231,76,60,.08);tr
 .pa-b1 b{background-image:linear-gradient(180deg,#8a6200,#5a3f00);font-size:84px}
 .pa-b2 b{background-image:linear-gradient(180deg,#6f767e,#454b52)}
 .pa-b3 b{background-image:linear-gradient(180deg,#7a4314,#4f2a0a);font-size:54px}
-.pa-b.pa-tie{border-radius:0}.pa-c:nth-child(2) .pa-b.pa-tie{border-top-left-radius:10px}.pa-c:nth-child(4) .pa-b.pa-tie{border-top-right-radius:10px}
-.pa-tie:after{content:"EX ÆQUO";position:absolute;top:6px;left:50%;transform:translateX(-50%);font:800 10px Inter,sans-serif;letter-spacing:.12em;color:rgba(0,0,0,.45);white-space:nowrap}
+.pa-b.pa-tie{border-radius:0}.pa-b1.pa-tie b{font-size:70px}.pa-b2.pa-tie b{font-size:56px}.pa-b3.pa-tie b{font-size:46px}.pa-c:nth-child(2) .pa-b.pa-tie{border-top-left-radius:10px}.pa-c:nth-child(4) .pa-b.pa-tie{border-top-right-radius:10px}
 .pa-floor{height:10px;background:linear-gradient(180deg,#3a2c20,#1a1512);border-radius:0 0 8px 8px;box-shadow:0 8px 18px rgba(0,0,0,.5)}
 .pa-mv{display:grid;grid-template-columns:1fr 1.18fr 1fr;margin-top:8px;text-align:center}.pa-mv .mv{font-size:12px}
 .avr .avs{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden}.avs svg{display:block;width:100%;height:100%}
@@ -514,9 +513,11 @@ body.sp-dragging .sp-door{border-color:#e74c3c;background:rgba(231,76,60,.08);tr
 .fr-f7{background:conic-gradient(from 30deg,#ffffff,#cfd4da,#6b737c,#cfd4da,#f4f6f8,#8a929b,#ffffff)}
 .fr-f8{background:conic-gradient(from 30deg,#fff6cc,#ffcf3f,#a87400,#ffcf3f,#fff1b8,#c99400,#fff6cc)}.fr-f8.frx{box-shadow:0 0 16px rgba(255,207,63,.6),0 3px 7px rgba(0,0,0,.6),inset 0 2px 1px rgba(255,255,255,.7),inset 0 -3px 3px rgba(0,0,0,.45)}
 .avr.fr-f6:after,.avr.fr-f7:after,.avr.fr-f8:after,.avr.fr-f10:after{content:"";background:repeating-conic-gradient(rgba(255,255,255,.75) 0 2.5deg,transparent 2.5deg 22.5deg),repeating-conic-gradient(from 1.5deg,rgba(0,0,0,.45) 0 2.5deg,transparent 2.5deg 22.5deg)}
-.fr-f9{background:#7f1d1d}.avr.fr-f9:before{content:"";background:conic-gradient(#7f1d1d,#ef4444,#f97316,#facc15,#fff3b0,#facc15,#f97316,#ef4444,#7f1d1d);animation:frspin 1.4s linear infinite}
-.avr.fr-f9:after{content:"";background:repeating-conic-gradient(from 0deg,rgba(255,240,180,.85) 0 3deg,transparent 3deg 15deg);animation:frspin 2.6s linear infinite reverse}
-.fr-f9.frx{animation:frfire 1.1s ease-in-out infinite}
+.fr-f9{background:#7f1d1d}.avr.fr-f9:before{content:"";background:conic-gradient(#7f1d1d,#ef4444,#f97316,#facc15,#fff3b0,#facc15,#f97316,#ef4444,#7f1d1d)}
+.fr-f9.frx{box-shadow:0 0 10px rgba(249,115,22,.55),0 3px 7px rgba(0,0,0,.6)}
+.fr-f15{background:#7f1d1d}.avr.fr-f15:before{content:"";background:conic-gradient(#7f1d1d,#ef4444,#f97316,#facc15,#fff3b0,#facc15,#f97316,#ef4444,#7f1d1d);animation:frspin 1.4s linear infinite}
+.avr.fr-f15:after{content:"";background:repeating-conic-gradient(from 0deg,rgba(255,240,180,.85) 0 3deg,transparent 3deg 15deg);animation:frspin 2.6s linear infinite reverse}
+.fr-f15.frx{animation:frfire 1.1s ease-in-out infinite}
 .fr-f10{background:repeating-conic-gradient(#facc15 0 15deg,#4c1d95 15deg 30deg)}.fr-f10.frx{box-shadow:0 0 12px rgba(250,204,21,.6),0 3px 7px rgba(0,0,0,.6),inset 0 2px 1px rgba(255,255,255,.6),inset 0 -3px 3px rgba(0,0,0,.5);animation:frzap 1.4s steps(1) infinite}
 .fr-f11{background:#0c4a6e}
 .avr.fr-f11:before{content:"";background:conic-gradient(#e0f2fe 0 9deg,#38bdf8 9deg 22deg,#ffffff 22deg 30deg,#0ea5e9 30deg 45deg,#bae6fd 45deg 54deg,#0284c7 54deg 68deg,#f0f9ff 68deg 76deg,#7dd3fc 76deg 90deg,#e0f2fe 90deg 99deg,#38bdf8 99deg 112deg,#ffffff 112deg 120deg,#0ea5e9 120deg 135deg,#bae6fd 135deg 144deg,#0284c7 144deg 158deg,#f0f9ff 158deg 166deg,#7dd3fc 166deg 180deg,#e0f2fe 180deg 189deg,#38bdf8 189deg 202deg,#ffffff 202deg 210deg,#0ea5e9 210deg 225deg,#bae6fd 225deg 234deg,#0284c7 234deg 248deg,#f0f9ff 248deg 256deg,#7dd3fc 256deg 270deg,#e0f2fe 270deg 279deg,#38bdf8 279deg 292deg,#ffffff 292deg 300deg,#0ea5e9 300deg 315deg,#bae6fd 315deg 324deg,#0284c7 324deg 338deg,#f0f9ff 338deg 346deg,#7dd3fc 346deg 360deg);animation:frspin 9s linear infinite}
@@ -712,8 +713,10 @@ const DEF = {
   indiv:0.5,   // part du niveau individuel dans la probabilité de chaque joueur (0 = équipe, 1 = individuel)
   margin:{on:true,close:0.7,small:0.85,normal:1,large:1.2,huge:1.4,limits:[2,4,7,11]}   // écart 1-2 / 3-4 / 5-7 / 8-11 / 12+
 };
-const ROUND_ORDER = ["1/8","Quart","Demi","Petite finale","Finale"];
-const ROUND_BY_SIZE = {16:"1/8",8:"Quart",4:"Demi",2:"Finale"};
+const ROUND_ORDER = ["1/16","1/8","Quart","Demi","Petite finale","Finale"];
+const ROUND_BY_SIZE = {32:"1/16",16:"1/8",8:"Quart",4:"Demi",2:"Finale"};
+const PHASE_NAME={"1/16":"seizièmes","1/8":"huitièmes",Quart:"quarts",Demi:"demies",Finale:"finale"};
+const phaseOf=B=>PHASE_NAME[ROUND_BY_SIZE[B]]||"finale";
 
 /* =====================================================================
    ÉTAT
@@ -781,8 +784,8 @@ function teamRecord(T,tid){
 function bracketOutcome(T){
   const out={first:null,second:null,third:null,fourth:null,tier:{}};
   const bm=(T.matches||[]).filter(m=>m.stage==="bracket");
-  bm.forEach(m=>{[m.a,m.b].forEach(t=>{if(t&&out.tier[t]==null)out.tier[t]=6})});
-  const lostIn={"1/8":6,"Quart":5,"Demi":3.5};
+  bm.forEach(m=>{[m.a,m.b].forEach(t=>{if(t&&out.tier[t]==null)out.tier[t]=6.9})});
+  const lostIn={"1/16":6.5,"1/8":6,"Quart":5,"Demi":3.5};
   bm.filter(scored).forEach(m=>{
     const W=m.sa>m.sb?m.a:m.b, L=m.sa>m.sb?m.b:m.a;
     if(m.round==="Finale"){out.first=W;out.second=L;out.tier[W]=1;out.tier[L]=2}
@@ -835,7 +838,7 @@ function rankPlayers(ids,S){
 }
 const stRankS=id=>{const s=st[id];return {pts:s.pts,pod:s.podiums||[0,0,0],hT:s.h2hT||{},hS:s.h2hS||{}}};
 function liveRank(g){const k="rk_"+g;return MEMO[k]||(MEMO[k]=rankPlayers(Object.keys(players).filter(id=>players[id].g===g&&st[id]&&st[id].games>0),stRankS))}
-const rkLab=(r,t)=>`${r}${t?" =":""}`;
+const rkLab=(r,t)=>`${t?"=":""}${r}`;
 function compute(Cin){MEMO={};
   const C=Cin||cfg(); st={}; RES={}; SEASONS={}; RANKMOVE={}; MOVE_T=null; MOVE_TID=null;
   let snaps=[];
@@ -1315,7 +1318,7 @@ function render(){
   if(!DB&&!SNAP){app.innerHTML=`<div class="empty">Impossible d'accéder aux données.<br>Connecte-toi à ton compte Claude pour voir le classement.</div>`;return}
   if(!loaded.p||!loaded.t){app.innerHTML=`<div class="empty">${loadNote||"Chargement des données…"}</div>`;return}
   if(((route.v==="admin"||ADMIN_VIEWS.includes(route.v))&&!adminOn())||(route.v==="table"&&!scorerOn())){route={v:"classement",g:"H"}}
-  ({classement:vClass,tournois:vTourn,tournoi:vTournoi,joueur:vJoueur,simulateur:vSimu,reglement:vRegles,joueurs:vJoueurs,reglages:vReglages,donnees:vDonnees,table:vTable,calibrage:vCalib,visuels:vVisuels,acces:vAcces,admin:vAdmin,session:vSession,duel:vDuel})[route.v]();
+  ({classement:vClass,tournois:vTourn,tournoi:vTournoi,joueur:vJoueur,simulateur:vSimu,reglement:vRegles,joueurs:vJoueurs,reglages:vReglages,donnees:vDonnees,table:vTable,calibrage:vCalib,visuels:vVisuels,acces:vAcces,admin:vAdmin,session:vSession,duel:vDuel})[route.v]();if(document.querySelector(".pa-n"))requestAnimationFrame(fitPodiumNames);
   if(ADMIN_VIEWS.includes(route.v)) app.insertAdjacentHTML("afterbegin",`<button class="back" onclick="go({v:'admin'})">← Admin</button>`);
   if(route.v!=="table"&&route.v!=="session"){const ab=annBannerHTML();if(ab)app.insertAdjacentHTML("afterbegin",ab)}
   if(route.v!=="table"){const jb=sessJoinBannerHTML();if(jb)app.insertAdjacentHTML("afterbegin",jb)}
@@ -1338,7 +1341,7 @@ function vClass(){
   if(S){
     const rows=SEASONS[S].rows, list=Object.keys(rows).filter(id=>players[id]?.g===g).sort((a,b)=>rows[a].rank-rows[b].rank);
     app.innerHTML=head+`<div class="note">Saison ${esc(S)} terminée : classement final.</div>
-    <div class="card lb">${list.map(id=>{const r=rows[id];return `<div class="lbr ${r.rank<=3?"top":""}" onclick="go({v:'joueur',id:'${id}'})"><div class="rank ${r.rank<=3?"medal":""}">${r.rank<=3?["🥇","🥈","🥉"][r.rank-1]+(r.tie?"=":""):rkLab(r.rank,r.tie)}</div>
+    <div class="card lb">${list.map(id=>{const r=rows[id];return `<div class="lbr ${r.rank<=3?"top":""}" onclick="go({v:'joueur',id:'${id}'})"><div class="rank ${r.rank<=3?"medal":""}">${r.rank<=3?(r.tie?"=":"")+["🥇","🥈","🥉"][r.rank-1]:rkLab(r.rank,r.tie)}</div>
       <div class="lbn"><b>${esc(players[id].name)}</b><small>${r.rt?tsLine(r):`${r.tourn} tournoi${r.tourn>1?"s":""} · ${rec(r.wins,r.draws||0,r.games-r.wins-(r.draws||0))}`}</small></div><div class="pts">${r.pts}</div></div>`}).join("")}</div>`;
     return;
   }
@@ -1350,7 +1353,7 @@ function vClass(){
   ${list.slice(3).map((id,j)=>{const i=j+3,s=st[id],el=s.tourn>=C.minT;
     const mv=showMv?RANKMOVE[id]:null, mvh=mv==="new"?`<span class="mv new">nouveau</span>`:mv>0?`<span class="mv up">▲ +${mv}</span>`:mv<0?`<span class="mv dn">▼ ${mv}</span>`:"";
     const rr=RK.rank[id];
-    return `<div class="lbr ${rr<=3?"top":""}" onclick="go({v:'joueur',id:'${id}'})"><div class="rkc"><div class="rank ${rr<=3?"medal":""}">${rr<=3?["🥇","🥈","🥉"][rr-1]+(RK.tie[id]?"=":""):rkLab(rr,RK.tie[id])}</div>${mvh}</div>
+    return `<div class="lbr ${rr<=3?"top":""}" onclick="go({v:'joueur',id:'${id}'})"><div class="rkc"><div class="rank ${rr<=3?"medal":""}">${rr<=3?(RK.tie[id]?"=":"")+["🥇","🥈","🥉"][rr-1]:rkLab(rr,RK.tie[id])}</div>${mvh}</div>
     ${avatarHTML(id,38)}<div class="lbn"><b>${esc(players[id].name)}${el?'<span class="elig" title="Éligible aux lots">✓</span>':""}</b><small>${tsLine(s)}${A?`<span style="display:block">MMR ${Math.round(s.mmr)}</span>`:""}</small></div>
     <div class="ptc"><div class="pts">${s.pts}</div>${(()=>{const b=showMv&&MOVE_TID&&s.byT[MOVE_TID];return b?`<span class="mv ${b.total>0?"up":b.total<0?"dn":""}">${b.total>0?"+":""}${b.total} pts</span>`:""})()}</div></div>`}).join("")}${list.length>3?"</div>":""}
   ${trophiesHTML(g)}
@@ -1359,6 +1362,13 @@ function vClass(){
 }
 
 /* Podium des 3 premiers */
+/* Noms du podium sur une seule ligne : on réduit la police jusqu'à ce que ça rentre */
+function fitPodiumNames(){const els=[...document.querySelectorAll(".pa-n")];
+  els.forEach(el=>{el.style.fontSize="";let f=parseFloat(getComputedStyle(el).fontSize);while(el.scrollWidth>el.clientWidth+1&&f>9){f-=.5;el.style.fontSize=f+"px"}});
+  /* même taille pour les joueurs d'une même marche (ex aequo) */
+  [1,2,3].forEach(r=>{const g=els.filter(el=>el.closest(".pa-"+r));if(g.length>1){const m=Math.min(...g.map(el=>parseFloat(getComputedStyle(el).fontSize)));g.forEach(el=>el.style.fontSize=m+"px")}})}
+addEventListener("resize",()=>requestAnimationFrame(fitPodiumNames));
+try{document.fonts?.ready?.then(()=>fitPodiumNames())}catch(e){}
 function podiumHTML(top,showMv,RK){
   if(!top.length) return "";
   const short=n=>esc(String(n).replace(/\s*\(démo\)/i,""));
@@ -1371,7 +1381,7 @@ function podiumHTML(top,showMv,RK){
       ${avatarHTML(id,rank===1?74:58,"pa-ring"+rank)}
       <div class="pa-n">${short(players[id].name)}</div>${lvlChip(id)?`<div class="pa-l"><span>${lvlTitle(playerLvl(id))}</span></div>`:""}
       <div class="pa-p">${s.pts} pts${b?` <span class="mv ${b.total>0?"up":b.total<0?"dn":""}">(${b.total>0?"+":""}${b.total})</span>`:""}</div>
-      <div class="pa-b pa-b${rank} ${tie?"pa-tie":""}"><b>${rank}</b></div></div>`};
+      <div class="pa-b pa-b${rank} ${tie?"pa-tie":""}"><b>${tie?"=":""}${rank}</b></div></div>`};
   const mvc=id=>{if(!id||!showMv)return "<span></span>";const mv=RANKMOVE[id];return mv==="new"?`<span class="mv new">nouveau</span>`:mv>0?`<span class="mv up">▲ +${mv}</span>`:mv<0?`<span class="mv dn">▼ ${mv}</span>`:`<span class="mv" style="color:var(--mut)">=</span>`};
   return `<div class="pa"><div class="pa-beam" aria-hidden="true"></div>${col(top[1],2)}${col(top[0],1)}${col(top[2],3)}</div><div class="pa-floor"></div>
   ${showMv?`<div class="pa-mv">${mvc(top[1])}${mvc(top[0])}${mvc(top[2])}</div>`:""}<div style="height:12px"></div>`;
@@ -1555,7 +1565,7 @@ function formatLabel(T){
 /* Fiche d'infos du tournoi : une case par info, plus lisible qu'une longue phrase */
 function tInfoHTML(T){
   const B=bracketSize(T), F=fmtMin(T), sw=fmtOf(T)==="swiss";
-  const ph={Quart:"quarts",Demi:"demies","1/8":"huitièmes"}[ROUND_BY_SIZE[B]]||"finale";
+  const ph=phaseOf(B);
   const nT=(T.teams||[]).length, ms=(T.matches||[]).filter(m=>!m.bye&&m.a&&m.b), done=ms.filter(scored).length;
   const it=(ic,val,tt)=>`<span class="ti-p" title="${tt}">${ic} ${val}</span>`;
   return `<div class="ti-row">
@@ -1628,7 +1638,7 @@ function tabFinale(T,R,A,c){
   const pf=bm.find(m=>m.round==="Petite finale");
   c.innerHTML=`${!bm.length?`<div class="note">La phase finale sera générée à la fin de la phase de groupes (${B} qualifiés).</div>`:""}
   <div class="bracket">${seq.map(([r,n])=>{const ms=bm.filter(m=>m.round===r).sort((a,b)=>a.slot-b.slot);
-    return `<div class="bcol"><div class="bhead">${r==="Quart"?"Quarts":r==="Demi"?"Demies":r==="1/8"?"Huitièmes":"Finale"}</div><div class="bstack">${Array.from({length:n},(_,k)=>box(ms[k])).join("")}</div>
+    return `<div class="bcol"><div class="bhead">${r==="Quart"?"Quarts":r==="Demi"?"Demies":r==="1/8"?"Huitièmes":r==="1/16"?"Seizièmes":"Finale"}</div><div class="bstack">${Array.from({length:n},(_,k)=>box(ms[k])).join("")}</div>
     ${r==="Finale"?`<div class="bhead" style="margin-top:14px">3e place</div>${box(pf)}`:""}</div>`}).join("")}</div>
   ${bm.some(scored)?`<div class="muted" style="margin-top:6px">Touchez un match joué pour voir les points de chaque joueur.</div>`:""}`;
 }
@@ -1827,7 +1837,7 @@ function vRegles(){
    ${C.koProtect?`<div class="note" style="margin-top:8px">🛡️ <b>Phase finale protégée</b> : une fois qualifié, une défaite en phase finale ne te fait pas perdre de points. Une victoire en rapporte normalement.</div>`:""}
    <div class="muted" style="margin-top:6px">Les bonus se cumulent : par exemple, le vainqueur d'un tableau à 8 gagne participation + sortie de poule + quart + demi + victoire = +${C.participation+B.pool+B.quarter+B.semi+B.first}.<br>🔒 Participation et bonus sont versés <b>au moment où l'équipe est éliminée</b> (ou après sa finale / petite finale) : ils restent acquis à la fin du tournoi, même après des défaites. Ils pourront être reperdus lors d'une prochaine session ou d'un prochain tournoi.</div></div>
   <div class="card"><h3>Égalité de points</h3><ol class="rules" style="padding-left:18px"><li>Tournois gagnés</li><li>Finales perdues (2e place)</li><li>3es places</li><li>Face-à-face en tournoi : matchs gagnés contre les autres joueurs à égalité (sur la saison)</li><li>Face-à-face en session, même principe</li></ol>
-  <div class="muted" style="margin-top:6px">Sinon : égalité, même rang affiché (« 4 = »), et le suivant est 6e. Le nombre de victoires ne compte pas, pour ne pas avantager ceux qui jouent le plus de matchs.</div></div>
+  <div class="muted" style="margin-top:6px">Sinon : égalité, même rang affiché (« =4 »), et le suivant est 6e. Le nombre de victoires ne compte pas, pour ne pas avantager ceux qui jouent le plus de matchs.</div></div>
   <div class="card"><h3>Niveaux & icônes</h3><ul class="rules">
    <li>Chaque joueur gagne de l'<b>XP sur toute sa carrière</b> (elle ne repart pas à zéro à chaque saison) : match joué <b>+${XP_R.match}</b>, victoire <b>+${XP_R.win}</b>, tournoi joué <b>+${XP_R.tourn}</b>, session jouée <b>+${XP_R.sess}</b>, podium 🥇 <b>+${XP_R.pod[0]}</b> 🥈 <b>+${XP_R.pod[1]}</b> 🥉 <b>+${XP_R.pod[2]}</b>.</li>
    <li>Passer du niveau N au niveau N+1 demande <b>${lvlStep(1)} + ${lvlStep(2)-lvlStep(1)} × (N−1) XP</b> : 60 XP pour le niveau 2, puis un peu plus à chaque niveau.</li>
@@ -1892,7 +1902,7 @@ function mTournament(id){
   <div class="row"><div id="wP"><label>Nombre de poules</label><select id="tP" onchange="fmtHint()">${[1,2,3,4].map(n=>`<option ${n==(T.pools||2)?"selected":""}>${n}</option>`).join("")}</select></div>
   <div id="wS"><label>Nombre de rondes</label><select id="tS" onchange="fmtHint()">${(()=>{const n=swissNTeams(T),rc=n>=2?swissRec(n):0,lo=Math.max(1,swissRoundsDone(T)),hi=Math.max(lo,(T.teams||[]).length>=2?swissMax((T.teams||[]).length):9),cur=T.swissRounds||(rc||4);
     return Array.from({length:hi-lo+1},(_,k)=>lo+k).map(v=>`<option value="${v}" ${v==cur?"selected":""}>${v}${v===rc?" (recommandé)":""}</option>`).join("")})()}</select></div>
-  <div><label>Phase finale</label><select id="tB" onchange="fmtHint()"><option value="8" ${bracketSize(T)==8?"selected":""}>Quarts (8 qualifiés)</option><option value="4" ${bracketSize(T)==4?"selected":""}>Demies (4 qualifiés)</option></select></div></div>
+  <div><label>Phase finale</label><select id="tB" onchange="fmtHint()">${[[32,"Seizièmes"],[16,"Huitièmes"],[8,"Quarts"],[4,"Demies"],[2,"Finale directe"]].map(([n,l])=>`<option value="${n}" ${bracketSize(T)==n?"selected":""}>${l} (${n} qualifiés)</option>`).join("")}</select></div></div>
   <div class="row"><div><label>Durée match de groupe (min)</label><input id="tMm" type="number" min="1" max="40" value="${T.matchMinutes??10}"></div>
   <div><label>Durée phase finale (min)</label><input id="tMf" type="number" min="1" max="40" value="${T.finalMinutes??T.matchMinutes??10}"></div>
   <div><label>Score limite (pts)</label><input id="tSl" type="number" min="5" max="50" value="${T.scoreLimit??21}"></div></div>
@@ -1910,9 +1920,9 @@ function fmtHint(){
   document.getElementById("wP").style.display=f==="pools"?"":"none";document.getElementById("wS").style.display=f==="swiss"?"":"none";
   let h;
   if(f==="swiss"){const T0=FORM_T||{},n=swissNTeams(T0),rc=n>=2?swissRec(n):0;
-    h=`${s} rondes : chaque équipe joue ${s} matchs contre des adversaires de même bilan, sans revoir le même adversaire. Les ${B} premiers vont en ${B===8?"quarts":"demies"}.<br>`+
+    h=`${s} rondes : chaque équipe joue ${s} matchs contre des adversaires de même bilan, sans revoir le même adversaire. Les ${B} premiers vont en ${phaseOf(B)}.<br>`+
       (rc?`💡 Recommandé pour ${n} équipes${(T0.teams||[]).length?"":" (max inscrits)"} : <b>${rc} rondes</b>.`:`💡 Recommandé : 3 rondes jusqu'à 8 équipes, 4 jusqu'à 16, 5 jusqu'à 32.`)+` Modifiable à tout moment avant la phase finale.`}
-  else{const q=Math.floor(B/p),x=B-q*p;h=`${p} poule(s) → ${q} qualifié(s) par poule${x?` + ${x} meilleur(s) ${q+1}e(s)`:""} → ${B===8?"quarts":"demies"}.${q<1?' <span class="l">Trop de poules pour cette phase finale.</span>':""}`}
+  else{const q=Math.floor(B/p),x=B-q*p;h=`${p} poule(s) → ${q} qualifié(s) par poule${x?` + ${x} meilleur(s) ${q+1}e(s)`:""} → ${phaseOf(B)}.${q<1?' <span class="l">Trop de poules pour cette phase finale.</span>':""}`}
   document.getElementById("bh").innerHTML=h;
 }
 async function saveTournamentForm(id){
@@ -3007,8 +3017,9 @@ const ACH=[
   {k:"third",ico:"x3",n:"Sur le podium",d:"Finir 3e d'un tournoi",t:s=>s.podAll[2]>=1},
   {k:"ko",ico:"x4",n:"Phase finale",d:"Sortir des poules d'un tournoi",t:s=>(s.log||[]).some(l=>l.stage==="bracket")},
   {k:"s5",ico:"x5",n:"En feu",d:"5 victoires d'affilée",t:s=>bestStreak(s)>=5},
+  {k:"s7",ico:"x5",noIco:true,n:"Brûlant",d:"7 victoires d'affilée",t:s=>bestStreak(s)>=7},
   {k:"s10",ico:"x6",n:"Inarrêtable",d:"10 victoires d'affilée",t:s=>bestStreak(s)>=10},
-  {k:"upset",ico:"x7",n:"Exploit",d:"Battre une équipe largement favorite (moins de 30 % de chances)",t:s=>(s.log||[]).some(l=>l.won&&l.E<.3)},
+  {k:"upset",ico:"x7",n:"Exploit",d:"Battre une équipe largement favorite (moins de 25 % de chances)",t:s=>(s.log||[]).some(l=>l.won&&l.E<.25)},
   {k:"crush",ico:"x8",n:"Rouleau compresseur",d:"Gagner un match avec 10 points d'écart ou plus (sur un match à 21)",t:s=>(s.log||[]).some(l=>l.won&&(l.me-l.op)*21/(l.lim||21)>=10)},
   {k:"wall",ico:"x9",n:"Le Mur",d:"Gagner un match en encaissant 5 points ou moins (sur un match à 21)",t:s=>(s.log||[]).some(l=>l.won&&l.op*21/(l.lim||21)<=5)},
   {k:"pg",ico:"x15",n:"Playground",d:"Participer à une session",t:s=>(s.sessAll||0)>=1},
@@ -3021,10 +3032,10 @@ const ACH=[
 const ACH_BY=Object.fromEntries(ACH.map(a=>[a.k,a]));
 const achOf=id=>MEMO["a"+id]||(MEMO["a"+id]=achOf0(id));
 const achOf0=id=>{const s=st[id];if(!s)return new Set();return new Set(ACH.filter(a=>{try{return a.t(s)}catch(e){return false}}).map(a=>a.k))};
-ACH.forEach(a=>{ICON_UNLOCK[a.ico]={ach:a.k}});
+ACH.forEach(a=>{if(!a.noIco)ICON_UNLOCK[a.ico]={ach:a.k}});
 /* Contours d'avatar à débloquer (niveau ou exploit) */
-const FRAMES=[{k:"f0",n:"Simple"},{k:"f1",n:"Orange",lvl:2},{k:"f2",n:"Double",lvl:4},{k:"f3",n:"Comics",lvl:6},{k:"f4",n:"Néon",lvl:8},{k:"f5",n:"Arc-en-ciel",lvl:20},
-  {k:"f6",n:"Bronze",ach:"third"},{k:"f7",n:"Argent",ach:"final"},{k:"f8",n:"Or",ach:"champ"},{k:"f9",n:"Flammes",ach:"s5"},{k:"f10",n:"Éclair",ach:"upset"},{k:"f11",n:"Diamant",ach:"dyn"},{k:"f12",n:"Saison",ach:"spod"},{k:"f13",n:"Couronne",ach:"schamp"},{k:"f14",n:"Le Boss",admin:true}];
+const FRAMES=[{k:"f0",n:"Simple"},{k:"f1",n:"Orange",lvl:3},{k:"f2",n:"Double",lvl:6},{k:"f3",n:"Comics",lvl:8},{k:"f4",n:"Néon",lvl:10},{k:"f5",n:"Arc-en-ciel",lvl:20},
+  {k:"f6",n:"Bronze",ach:"third"},{k:"f7",n:"Argent",ach:"final"},{k:"f8",n:"Or",ach:"champ"},{k:"f9",n:"Braises",ach:"s5"},{k:"f15",n:"Flammes",ach:"s7"},{k:"f10",n:"Éclair",ach:"upset"},{k:"f11",n:"Diamant",ach:"dyn"},{k:"f12",n:"Saison",ach:"spod"},{k:"f13",n:"Couronne",ach:"schamp"},{k:"f14",n:"Le Boss",admin:true}];
 /* Éléments décoratifs en plus du contour (halo, étincelles, couronne) */
 function frameExtras(fr){
   const spk=n=>Array.from({length:n},(_,i)=>`<span class="fx spk s${i}"></span>`).join("");
@@ -3579,14 +3590,17 @@ async function ccSave(){if(!CC.obj&&!CC.img)return toast("Choisis une icône");c
 var AVATARS={}, AVREQ={}, avUnsub=null, avReqUnsub=null, avReqKey="";
 const initials=id=>{const w=String(players[id]?.name||"?").replace(/\s*\(démo\)/i,"").replace(/[^\p{L}\p{N} ]/gu," ").trim().split(/\s+/).filter(Boolean);return ((w.length>1?w[0][0]+w[1][0]:(w[0]||"?").slice(0,2))).toUpperCase()};
 function avatarHTML(id,size,cls=""){let A=AVATARS[id]||{}; if(!A.img&&!A.obj&&cfg().autoAv!==false) A={...autoAvatar(id),...(A.fr?{fr:A.fr}:{})}; const a=A.img;
-  const fr=A.fr&&FRAME_BY[A.fr]?A.fr:null; if(fr&&fr!=="f0") cls="frx fr-"+fr; const b=Math.max(3,Math.round(size*(fr==="f14"?.14:fr==="f11"||fr==="f13"?.11:fr==="f12"?.1:.085)));
+  let fr=A.fr&&FRAME_BY[A.fr]?A.fr:null;
+  /* contour choisi mais plus débloqué (conditions durcies) : on retombe sur le meilleur contour disponible */
+  if(fr&&fr!=="f0"&&!FRAME_BY[fr].admin&&players[id]&&!(MEMO["uk"+id]??=new Set(unlockedOf(id))).has("f:"+fr)){const au=autoAvatar(id).fr;fr=au&&FRAME_BY[au]?au:null}
+  if(fr&&fr!=="f0") cls="frx fr-"+fr; const b=Math.max(3,Math.round(size*(fr==="f14"?.14:fr==="f11"||fr==="f13"?.11:fr==="f12"?.1:.085)));
   const lv=size>=30&&st[id]&&st[id].gamesAll?`<span class="fx lvb ${lvbTier(playerLvl(id))}" style="font-size:${Math.max(8,Math.round(size*.14))}px" title="Niveau ${playerLvl(id)}">${playerLvl(id)}</span>`:"";
   return `<div class="avr ${cls}" style="width:${size}px;height:${size}px;--b:${b}px;--bb:${b}px;--ob:${Math.max(10,Math.round(size*.2))}px">${fr?frameExtras(fr):""}${lv}${a?`<img src="${a}" alt="">`:ICON_AV.has(A.obj)?`<span class="avs">${ICON_AV.svg(A.obj,"a"+(++avN),A.st)}</span>`:`<i style="font-size:${Math.round(size*.36)}px">${esc(initials(id))}</i>`}</div>`}
 /* Avatar automatique (joueurs sans image) : dernière icône débloquée la plus prestigieuse + meilleur contour */
 /* Couleur de la pastille de niveau : de plus en plus « premium » */
 const lvbTier=l=>l>=30?"lb6":l>=25?"lb5":l>=20?"lb4":l>=15?"lb3":l>=10?"lb2":l>=5?"lb1":"lb0";
 const ACH_RANK=["schamp","spod","dyn","s10","cent","champ","upset","s5","final","loyal","third","wall","crush","ko","pg"];
-const FRAME_RANK=["f13","f11","f12","f5","f9","f8","f10","f7","f6","f4","f3","f2","f1"];
+const FRAME_RANK=["f13","f11","f12","f5","f15","f9","f8","f10","f7","f6","f4","f3","f2","f1"];
 function autoAvatar(id){return MEMO["v"+id]||(MEMO["v"+id]=autoAvatar0(id))}
 function autoAvatar0(id){
   const s=st[id]; if(!s||!s.gamesAll) return {};
@@ -3598,7 +3612,7 @@ function autoAvatar0(id){
     const T=tournaments[l.tid]; const S=RES[l.tid]?.season; if(curS!==null&&S!==curS) seasonEnd(curS); curS=S;
     if(!seen.has(l.tid)){seen.add(l.tid);nEv++;xp+=T&&T.kind==="session"?XP_R.sess:XP_R.tourn;if(nEv>=10)ach("loyal")}
     xp+=XP_R.match;games++; if(l.won){xp+=XP_R.win;streak++}else streak=0;
-    if(streak>=5)ach("s5"); if(streak>=10)ach("s10"); if(l.won&&l.E<.3)ach("upset"); if(l.won&&l.me-l.op>=10)ach("crush"); if(l.won&&l.op<=5)ach("wall"); if(l.stage==="bracket")ach("ko"); if(games>=100)ach("cent");
+    if(streak>=5)ach("s5"); if(streak>=7)ach("s7"); if(streak>=10)ach("s10"); if(l.won&&l.E<.25)ach("upset"); if(l.won&&l.me-l.op>=10)ach("crush"); if(l.won&&l.op<=5)ach("wall"); if(l.stage==="bracket")ach("ko"); if(games>=100)ach("cent");
     const nx=s.log[k+1];
     if((!nx||nx.tid!==l.tid)&&T&&T.status==="done"&&T.kind!=="session"){const bo=RES[l.tid]?.ranking?.bo,tm=s.byT[l.tid]?.team;
       if(bo&&tm){if(bo.first===tm){xp+=XP_R.pod[0];champs++;ach("champ");if(champs>=3)ach("dyn")}else if(bo.second===tm){xp+=XP_R.pod[1];ach("final")}else if(bo.third===tm){xp+=XP_R.pod[2];ach("third")}}}
