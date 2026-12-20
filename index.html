@@ -650,6 +650,27 @@ nav button.navlive:not(.on){border-color:#ff7a1a;box-shadow:0 0 10px rgba(255,12
 .reg-box{margin-top:10px;border-color:rgba(255,138,0,.45)}
 .reg-item{padding:10px 0;border-bottom:1px solid var(--line)}.reg-item:last-child{border-bottom:0}
 .reg-me{display:flex;align-items:center;gap:6px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;font-weight:600}
+.rg-steps{display:flex;align-items:center;gap:6px;margin-bottom:14px}.rg-steps i{flex:1;height:2px;background:var(--line)}
+.rg-st{display:flex;align-items:center;gap:6px;color:var(--mut);font-size:12px;font-weight:600}.rg-st b{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--line);font-size:12px}
+.rg-st.on{color:var(--txt)}.rg-st.on b{border-color:var(--acc);background:var(--acc);color:#1a0f05}.rg-st.done b{border-color:#3fb950;color:#3fb950}
+.rg-me{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--line);border-radius:10px}
+.rg-chips{display:flex;flex-wrap:wrap;gap:6px}.rg-chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 4px;border-radius:99px;background:rgba(249,115,22,.14);border:1px solid rgba(249,115,22,.5);font-size:13px;font-weight:600;cursor:pointer}
+.rg-chip.me{background:rgba(255,255,255,.06);border-color:var(--line);cursor:default}.rg-chip small{color:var(--mut);font-weight:500}.rg-chip.empty{border-style:dashed;background:none;color:var(--mut);padding:6px 12px;cursor:default}
+.rg-list{margin-top:8px;max-height:46vh;overflow:auto;border:1px solid var(--line);border-radius:12px}
+.rg-it{display:flex;align-items:center;gap:10px;padding:8px 10px;border-bottom:1px solid var(--line);cursor:pointer}.rg-it:last-child{border-bottom:0}
+.rg-it.on{background:rgba(249,115,22,.12)}.rg-it.off{opacity:.45;cursor:default}.rg-nm{flex:1;min-width:0;display:flex;flex-direction:column}.rg-nm small{color:var(--mut)}
+.rg-ck{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);font-weight:700;flex:none}.rg-it.on .rg-ck{background:var(--acc);border-color:var(--acc);color:#1a0f05}.rg-ck small{font-size:10px;line-height:1.1;text-align:center;color:var(--mut)}
+.rg-it.off .rg-ck:has(small){width:auto;border:0}
+.rg-recap{border:1px solid var(--line);border-radius:12px;padding:12px}.rg-tn{font:700 22px Oswald,Inter,sans-serif;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.rg-row{display:flex;align-items:center;gap:10px;padding:6px 0;border-top:1px solid var(--line)}.rg-row span:nth-child(2){flex:1;font-weight:600}.rg-av{width:34px;height:34px;display:grid;place-items:center}
+.achp{text-align:center}.achp-i{width:120px;height:120px;margin:4px auto 10px;filter:grayscale(1) brightness(.6)}.achp.on .achp-i{filter:none;animation:achpop .5s ease-out}.achp-i svg{width:100%;height:100%}
+@keyframes achpop{0%{transform:scale(.6)}70%{transform:scale(1.08)}100%{transform:scale(1)}}
+.achp-n{font:700 24px Oswald,Inter,sans-serif;text-transform:uppercase;color:var(--acc)}.achp-s{font-size:13px;color:var(--mut);margin:2px 0 12px}.achp.on .achp-s{color:#3fb950}
+.achp-d{border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px}.achp-r{font-size:12.5px;margin-top:10px;color:var(--txt)}
+.an-l{font:700 15px Oswald,Inter,sans-serif;color:var(--acc);margin:12px 4px 4px}.an-c{padding:0}
+.an-r{display:flex;align-items:center;gap:12px;padding:9px 12px;border-bottom:1px solid var(--line);cursor:pointer}.an-r:last-child{border-bottom:0}.an-r:active{background:rgba(255,255,255,.04)}
+.an-t{flex:1;min-width:0}.an-n{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.an-n small{color:var(--mut);font-weight:500}
+.an-s{font-size:12.5px;color:var(--mut);margin-top:2px}.an-s b{color:var(--acc)}.an-rk{color:var(--txt);font-weight:700}.an-rk small{font-size:9px;vertical-align:super}.an-go{color:var(--mut);font-size:22px}
 .reg-slot{margin-top:6px}
 .pay-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 0}
 .pay{flex:none;border:1px solid #3a332d;background:rgba(25,23,22,.9);color:var(--mut);border-radius:999px;padding:4px 10px;font:600 12px Inter;cursor:pointer}
@@ -673,6 +694,11 @@ nav button.navlive:not(.on){border-color:#ff7a1a;box-shadow:0 0 10px rgba(255,12
 .tc.tc-s .tc-kind{color:#7dd3fc}
 .tc-sub{font-size:12px;margin-top:4px}
 .tc-body{padding:4px 14px 8px}
+.np-d{margin-top:10px}.np-d>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1px dashed var(--line);border-radius:10px;color:var(--mut);font:600 13px Inter,sans-serif}.np-d>summary::-webkit-details-marker{display:none}.np-d>summary::marker{content:""}.np-d[open]>summary{color:var(--acc);border-color:var(--acc)}
+.g-big{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:14px 16px;border-radius:12px;border:0;background:#fff;color:#1f1f1f;font:600 16px Inter,Roboto,Arial,sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35)}.g-big:active{transform:scale(.98)}
+.g-hint{font-size:12.5px;color:var(--mut);text-align:center;margin-top:8px}.g-hint b{color:var(--txt)}
+.lg-sep{display:flex;align-items:center;gap:10px;margin:18px 0 12px;color:var(--mut);font-size:12px}.lg-sep:before,.lg-sep:after{content:"";flex:1;height:1px;background:var(--line)}
+.lg-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border:1px solid var(--line);border-radius:12px;margin-bottom:10px}.lg-tabs button{border:0;background:none;color:var(--mut);font:600 13px Inter,sans-serif;padding:9px 6px;border-radius:9px;cursor:pointer}.lg-tabs button.on{background:rgba(249,115,22,.18);color:var(--txt)}
 .g-btn{display:flex;align-items:center;justify-content:center;gap:10px}.g-ic{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#fff;color:#141210;font:800 14px Arial,sans-serif;flex:none}
 </style>
 </head>
@@ -1206,16 +1232,18 @@ document.addEventListener("focusout",()=>setTimeout(()=>{if(pendingRender&&!edit
 function parseHash(){
   const h=location.hash.slice(1);let m;
   if(h==="classement-f") return {v:"classement",g:"F"};
+  if(h==="annuaire"||h==="annuaire-f") return {v:"annuaire",g:h==="annuaire-f"?"F":"H"};
   if(h==="tournois") return {v:"tournois"};
   if(m=h.match(/^t-([a-z0-9]+)(?:-([a-z]+))?$/)) return {v:"tournoi",id:m[1],tab:m[2]||null};
-  if(m=h.match(/^j-([a-z0-9]+)$/)) return {v:"joueur",id:m[1]};
+  if(m=h.match(/^j-([a-z0-9]+)(-a)?$/)) return {v:"joueur",id:m[1],...(m[2]?{from:"annuaire"}:{})};
   if(["simulateur","reglement","joueurs","reglages","donnees","table","calibrage","visuels","acces","admin","session","duel"].includes(h)) return {v:h};
   return {v:"classement",g:"H"};
 }
 function hashOf(r){
   if(r.v==="classement") return r.g==="F"?"classement-f":"classement";
   if(r.v==="tournoi") return "t-"+r.id+(r.tab?"-"+r.tab:"");
-  if(r.v==="joueur") return "j-"+r.id;
+  if(r.v==="joueur") return "j-"+r.id+(r.from==="annuaire"?"-a":"");
+  if(r.v==="annuaire") return r.g==="F"?"annuaire-f":"annuaire";
   return r.v;
 }
 /* Accueil : le tournoi en cours s'il y en a un, sinon le classement. */
@@ -1306,19 +1334,20 @@ function render(){
   if(lt) items.push({k:"live",l:`🔥 ${ls?"Session":"Tournoi"}`,go:ls&&sc?"go({v:'session'})":`go({v:'tournoi',id:'${lt.id}'})`,live:1});
   if(lt&&sc) items.push({k:"table",l:"⏱️ Table"});   /* en direct : la table de marque juste à côté */
   items.push({k:"classement",l:"🏆 Classement"});
+  items.push({k:"annuaire",l:"👥 Joueurs"});
   if(!lt||ls) items.push({k:"tournois",l:"🗓️ Tournois"});
   if(!ls) items.push({k:"session",l:"🏀 Session"});
   items.push({k:"reglement",l:"📖 Règles"});
   if(sc&&!lt) items.push({k:"table",l:"⏱️ Table"});
   const onLive=lt&&((route.v==="tournoi"&&route.id===lt.id)||(ls&&route.v==="session"));
-  const cur=onLive?"live":route.v==="joueur"?"classement":route.v==="tournoi"?(tournaments[route.id]&&isSession(tournaments[route.id])?"session":"tournois"):ADMIN_VIEWS.includes(route.v)?"admin":route.v;
+  const cur=onLive?"live":route.v==="joueur"?(route.from==="annuaire"?"annuaire":"classement"):route.v==="tournoi"?(tournaments[route.id]&&isSession(tournaments[route.id])?"session":"tournois"):ADMIN_VIEWS.includes(route.v)?"admin":route.v;
   const aviews=adminOn()?[["admin",""]]:[];
   nav.innerHTML=items.map(x=>`<button class="${cur===x.k?"on":""} ${x.live?"navlive":""}" onclick="${x.go||`go({v:'${x.k}'})`}">${x.l}</button>`).join("")+aviews.map(([k,l])=>`<button class="adm ${cur===k?"on":""}" title="Admin" aria-label="Admin" onclick="go({v:'${k}'})">⚙${todoCount()?`<span class="todo-dot">${todoCount()}</span>`:""}</button>`).join("");
   nav.querySelector("button.on")?.scrollIntoView({inline:"nearest",block:"nearest"});
   if(!DB&&!SNAP){app.innerHTML=`<div class="empty">Impossible d'accéder aux données.<br>Connecte-toi à ton compte Claude pour voir le classement.</div>`;return}
   if(!loaded.p||!loaded.t){app.innerHTML=`<div class="empty">${loadNote||"Chargement des données…"}</div>`;return}
   if(((route.v==="admin"||ADMIN_VIEWS.includes(route.v))&&!adminOn())||(route.v==="table"&&!scorerOn())){route={v:"classement",g:"H"}}
-  ({classement:vClass,tournois:vTourn,tournoi:vTournoi,joueur:vJoueur,simulateur:vSimu,reglement:vRegles,joueurs:vJoueurs,reglages:vReglages,donnees:vDonnees,table:vTable,calibrage:vCalib,visuels:vVisuels,acces:vAcces,admin:vAdmin,session:vSession,duel:vDuel})[route.v]();if(document.querySelector(".pa-n"))requestAnimationFrame(fitPodiumNames);
+  ({classement:vClass,annuaire:vAnnuaire,tournois:vTourn,tournoi:vTournoi,joueur:vJoueur,simulateur:vSimu,reglement:vRegles,joueurs:vJoueurs,reglages:vReglages,donnees:vDonnees,table:vTable,calibrage:vCalib,visuels:vVisuels,acces:vAcces,admin:vAdmin,session:vSession,duel:vDuel})[route.v]();if(document.querySelector(".pa-n"))requestAnimationFrame(fitPodiumNames);
   if(ADMIN_VIEWS.includes(route.v)) app.insertAdjacentHTML("afterbegin",`<button class="back" onclick="go({v:'admin'})">← Admin</button>`);
   if(route.v!=="table"&&route.v!=="session"){const ab=annBannerHTML();if(ab)app.insertAdjacentHTML("afterbegin",ab)}
   if(route.v!=="table"){const jb=sessJoinBannerHTML();if(jb)app.insertAdjacentHTML("afterbegin",jb)}
@@ -1406,7 +1435,7 @@ function vJoueur(){
   const past=Object.entries(s.past);
   const rankNow=s.games?(liveRank(p.g).rank[id]||0):0;
   app.innerHTML=`
-  <button class="back" onclick="go({v:'classement',g:'${p.g}'})">← Classement ${p.g==="H"?"Hommes":"Femmes"}</button>
+  ${route.from==="annuaire"?`<button class="back" onclick="go({v:'annuaire',g:'${p.g}'})">← Joueurs</button>`:`<button class="back" onclick="go({v:'classement',g:'${p.g}'})">← Classement ${p.g==="H"?"Hommes":"Femmes"}</button>`}
   <div class="pj-head">${avatarHTML(id,64,rankNow>=1&&rankNow<=3?"pa-ring"+rankNow:"")}<div style="min-width:0">
   <h2 class="${p.g==="F"&&A?"F":""}" style="${p.nick?"margin-bottom:0":""}">${esc(p.name)}${rankNow>=1&&rankNow<=3?`<span class="pmedal" title="${rankNow}${rankNow===1?"er":"e"} au classement">${["🥇","🥈","🥉"][rankNow-1]}</span>`:""}</h2>
   ${p.nick?`<div class="muted pfull">${esc(pFull(p))}</div>`:""}
@@ -1850,6 +1879,33 @@ function vRegles(){
 }
 
 /* ---------- Admin : joueurs ---------- */
+/* ---------- Onglet Joueurs : tous les joueurs par ordre alphabétique, Hommes / Femmes ---------- */
+let ANQ="";
+function vAnnuaire(){
+  const g=route.g||"H", RK=liveRank(g);
+  const ids=Object.keys(players).filter(id=>(players[id].g||"H")===g).sort((a,b)=>pFull(players[a]).localeCompare(pFull(players[b]),"fr",{sensitivity:"base"}));
+  const nH=Object.values(players).filter(p=>(p.g||"H")==="H").length, nF=Object.values(players).length-nH;
+  app.innerHTML=`<div class="seg"><button class="${g==="H"?"on":""}" onclick="go({v:'annuaire',g:'H'})">Hommes <small>${nH}</small></button><button class="${g==="F"?"on":""}" onclick="go({v:'annuaire',g:'F'})">Femmes <small>${nF}</small></button></div>
+    <input id="anQ" placeholder="🔍 Rechercher (prénom, nom, pseudo)…" value="${esc(ANQ)}" oninput="ANQ=this.value;anList()" autocomplete="off">
+    <div id="anL" style="margin-top:10px"></div>`;
+  anList();
+}
+function anList(){
+  const el=document.getElementById("anL"); if(!el) return;
+  const g=route.g||"H", RK=liveRank(g), q=normName(ANQ||"");
+  let ids=Object.keys(players).filter(id=>(players[id].g||"H")===g);
+  if(q) ids=ids.filter(id=>{const p=players[id];return normName(pFull(p)+" "+(p.nick||"")+" "+(p.name||"")).includes(q)});
+  ids.sort((a,b)=>pFull(players[a]).localeCompare(pFull(players[b]),"fr",{sensitivity:"base"}));
+  if(!ids.length){el.innerHTML=`<div class="empty">Aucun joueur${q?` pour « ${esc(ANQ)} »`:""}.</div>`;return}
+  let last="", h="";
+  ids.forEach(id=>{const p=players[id], s=st[id], L=(pFull(p)[0]||"#").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+    if(L!==last){if(last)h+="</div>";h+=`<div class="an-l">${esc(L)}</div><div class="card an-c">`;last=L}
+    const r=RK.rank[id], sg=s&&s.games;
+    const line=sg?`<span class="an-rk">${rkLab(r,RK.tie[id])}<small>e</small></span> · <b>${Math.round(s.pts)} pts</b> · ${s.wins}V-${s.games-s.wins-(s.draws||0)}D${s.tourn?` · ${s.tourn} tournoi${s.tourn>1?"s":""}`:""}${s.sess?` · ${s.sess} session${s.sess>1?"s":""}`:""}`
+      :(s&&s.gamesAll?`Pas encore joué cette saison · ${s.gamesAll} match${s.gamesAll>1?"s":""} en carrière`:`Pas encore de match`);
+    h+=`<div class="an-r" onclick="go({v:'joueur',id:'${id}',from:'annuaire'})">${avatarHTML(id,42)}<div class="an-t"><div class="an-n">${esc(pFull(p))}${p.nick?` <small>« ${esc(p.nick)} »</small>`:""}</div><div class="an-s">${line}</div></div><span class="an-go">›</span></div>`});
+  el.innerHTML=h+"</div>";
+}
 function vJoueurs(){
   const ids=Object.keys(players).sort((a,b)=>players[a].name.localeCompare(players[b].name));
   app.innerHTML=`<h2>Joueurs (${ids.length})</h2>
@@ -1967,7 +2023,7 @@ function mTeam(tid,teamId){
   <label>Joueurs (3 ou 4) — <span id="eCnt">${team.roster.length}</span> sélectionné(s)</label>
   <input id="eS" placeholder="Rechercher un joueur…" oninput="document.querySelectorAll('#ePl label').forEach(l=>l.style.display=l.dataset.n.includes(this.value.toLowerCase())?'':'none')">
   <div class="plist" id="ePl">${ids.map(id=>{const p=players[id],tk=taken[id];return `<label data-n="${esc(p.name.toLowerCase())}" class="${tk?"dis":""}"><input type="checkbox" value="${id}" ${team.roster.includes(id)?"checked":""} ${tk?"disabled":""} onchange="document.getElementById('eCnt').textContent=document.querySelectorAll('#ePl input:checked').length"><span class="${p.g==="F"?"F":""}">${esc(p.name)}</span><span class="muted" style="margin-left:auto">${tk?esc(tk):p.g}</span></label>`}).join("")||'<div class="muted" style="padding:10px">Aucun joueur.</div>'}</div>
-  <div class="card" style="margin-top:10px;padding:10px"><div class="muted">Joueur absent de la liste ?</div><div style="margin-top:6px">${npFields("q")}</div><div class="row" style="margin-top:6px"><select id="qG"><option>H</option><option>F</option></select><button class="btn sm" style="flex:none" onclick="quickAdd()">Créer</button></div></div>
+  <details class="np-d"><summary>➕ Joueur absent de la liste ?</summary><div class="card" style="margin-top:8px;padding:10px">${npFields("q")}<div class="row" style="margin-top:6px"><select id="qG"><option>H</option><option>F</option></select><button class="btn sm" style="flex:none" onclick="quickAdd()">Créer</button></div></div></details>
   <div class="row" style="margin-top:14px"><button class="btn" onclick="saveTeam('${tid}','${teamId||""}')">Enregistrer</button><button class="btn sec" onclick="closeModal()">Annuler</button></div>`);
 }
 async function quickAdd(){
@@ -2411,13 +2467,23 @@ function renderRoleBar(){
   el.title=FBUSER?("Mon compte · vue "+ROLE_LABEL[effRole()]):"Connexion / créer un compte";
   el.classList.toggle("ro-admin",!!FBUSER&&effRole()==="admin"); el.classList.toggle("ro-marq",!!FBUSER&&effRole()==="marqueur");
 }
+/* Écran de connexion : Google en premier (1 clic), e-mail en second avec deux onglets clairs */
+let LG_MODE="login";
+function lgDraw(){
+  const cr=LG_MODE==="create";
+  modal(`<h3>Connexion</h3><div class="muted" style="margin-bottom:14px">Un compte sert à <b style="color:var(--txt)">inscrire ton équipe</b> aux tournois et à retrouver ta fiche joueur. Pas besoin de compte pour suivre les résultats.</div>
+    <button class="g-big" onclick="loginGoogle()"><svg class="g-logo" viewBox="0 0 48 48" width="22" height="22" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Continuer avec Google</span></button>
+    <div class="g-hint">⚡ Le plus simple : <b>1 clic</b>, pas de mot de passe à retenir, pas d'e-mail à confirmer.</div>
+    <div class="lg-sep"><span>ou avec ton e-mail</span></div>
+    <div class="lg-tabs"><button class="${cr?"":"on"}" onclick="lgMode('login')">J'ai déjà un compte</button><button class="${cr?"on":""}" onclick="lgMode('create')">Créer un compte</button></div>
+    <input id="lgE" type="email" placeholder="E-mail" autocomplete="email">
+    <input id="lgP" type="password" placeholder="${cr?"Choisis un mot de passe (6 caractères min.)":"Mot de passe"}" style="margin-top:6px" autocomplete="${cr?"new-password":"current-password"}" onkeydown="if(event.key==='Enter')loginEmail(${cr})">
+    <button class="btn" style="width:100%;margin-top:10px" onclick="loginEmail(${cr})">${cr?"Créer mon compte":"Se connecter"}</button>
+    ${cr?`<div class="muted" style="font-size:12px;margin-top:6px">Tu recevras un e-mail pour confirmer ton adresse (regarde aussi les spams).</div>`:`<button class="ss-all" style="margin-top:8px" onclick="resetPwd()">Mot de passe oublié ?</button>`}`);
+}
+function lgMode(m){const e=document.getElementById("lgE")?.value||"";LG_MODE=m;lgDraw();const el=document.getElementById("lgE");if(el){el.value=e;(e?document.getElementById("lgP"):el).focus()}}
 function mRole(){
-  if(!FBUSER) return modal(`<h3>Connexion</h3><div class="muted" style="margin-bottom:12px">Crée ton compte pour <b style="color:var(--txt)">inscrire ton équipe</b> aux tournois et retrouver ta fiche joueur. Pas besoin de compte pour suivre les résultats.</div>
-    <input id="lgE" type="email" placeholder="E-mail" autocomplete="email"><input id="lgP" type="password" placeholder="Mot de passe (6 caractères min.)" style="margin-top:6px" autocomplete="current-password">
-    <div class="row" style="margin-top:10px"><button class="btn" onclick="loginEmail(false)">Se connecter</button><button class="btn sec" onclick="loginEmail(true)">Créer un compte</button></div>
-    <button class="ss-all" style="margin-top:10px" onclick="resetPwd()">Mot de passe oublié ?</button>
-    <div class="muted" style="text-align:center;margin:14px 0 6px">ou</div>
-    <button class="btn sec g-btn" style="width:100%" onclick="loginGoogle()"><span class="g-ic">G</span>Continuer avec Google</button>`);
+  if(!FBUSER) return lgDraw();
   modal(`<h3>Mon compte</h3><div class="muted" style="margin-bottom:10px">${esc(FBUSER.displayName||FBUSER.email||"")} · profil <b style="color:var(--acc2)">${ROLE_LABEL[ROLE]}</b></div>
   ${!FBUSER.emailVerified?`<div class="note">📧 Ton e-mail n'est pas encore confirmé. Ouvre le lien reçu par e-mail (regarde les spams), puis touche « J'ai confirmé ».</div><div class="row" style="margin-bottom:10px"><button class="btn" onclick="checkVerif()">J'ai confirmé</button><button class="btn sec" onclick="resendVerif()">Renvoyer l'e-mail</button></div>`:""}
   ${isVerified()?ficheHTML():""}
@@ -2527,43 +2593,92 @@ function regBoxHTML(T){
 }
 
 /* ---------- Formulaire d'inscription (capitaine) ---------- */
+/* ---------- Inscription d'équipe en 3 étapes (capitaine) ----------
+   1. Nom de l'équipe (+ ta fiche si tu n'en as pas)  2. Coéquipiers : uniquement des joueurs qui ont une fiche  3. Récap & envoi */
+let RG=null;
 function mRegister(tid){
   if(!FBUSER){toast("Crée ton compte ou connecte-toi pour inscrire ton équipe",4000);return mRole()}
   if(!isVerified()){toast("Confirme d'abord ton e-mail (lien reçu par e-mail)",4500);return mRole()}
-  const T=tournaments[tid]; if(!T) return;
-  const mp=myPid(), P=tPrice(T);
-  const names=Object.values(players).map(p=>[pFull(p),p.nick||""]).sort((a,b)=>a[0].localeCompare(b[0]));
-  const slot=(i,opt)=>`<div class="row reg-slot"><input id="rgN${i}" list="rgList" placeholder="${opt?"Joueur 4 (remplaçant, optionnel)":"Joueur "+(i+1)+" · Prénom Nom"}" style="flex:3" autocomplete="off"><select id="rgG${i}" style="flex:1"><option value="H">H</option><option value="F">F</option></select></div>`;
-  modal(`<h3>Inscrire mon équipe</h3><div class="muted" style="margin-bottom:8px">${esc(T.name)} · ${fmtDate(T.date)}</div>
-  <label>Nom de l'équipe</label><input id="rgT" placeholder="Ex : Les Gardois" maxlength="30">
-  <label>Toi (capitaine)</label>
-  ${mp?`<div class="reg-me">${esc(cleanN(mp))} <span class="tag ok">ta fiche</span></div>`
-    :`${npFields("rgMe",splitFull(FBUSER.displayName||""))}<div class="row reg-slot"><select id="rgMeG"><option value="H">Homme</option><option value="F">Femme</option></select></div>`}
-  <label>Tes coéquipiers</label>
-  ${slot(1)}${slot(2)}${slot(3,true)}
-  <datalist id="rgList">${names.map(([n,k])=>`<option value="${esc(n)}">${k?esc(k):""}</option>`).join("")}</datalist>
-  <div class="muted" style="margin-top:6px;font-size:12px">Écris le nom exact s'ils ont déjà joué (suggestions) pour garder leur classement. Les nouveaux sont créés à la validation.</div>
-  ${P?`<div class="note" style="margin-top:10px">💶 ${eur(P)} par joueur, à régler à l'organisateur. L'équipe est validée une fois l'inscription acceptée.</div>`:""}
-  <div class="row" style="margin-top:14px"><button class="btn" onclick="sendReg('${tid}')">Envoyer l'inscription</button><button class="btn sec" onclick="closeModal()">Annuler</button></div>`);
+  if(!tournaments[tid]) return;
+  RG={tid,step:1,name:"",sel:[],q:"",me:null};
+  rgDraw();
+}
+function rgTaken(T){const s=new Set();(T.teams||[]).forEach(t=>t.roster.forEach(id=>s.add(id)));return s}
+function rgDraw(){
+  const T=tournaments[RG.tid], mp=myPid(), P=tPrice(T), st0=RG.step;
+  const dots=`<div class="rg-steps">${["Équipe","Coéquipiers","Envoi"].map((l,i)=>`<div class="rg-st ${i+1<st0?"done":i+1===st0?"on":""}"><b>${i+1<st0?"✓":i+1}</b><span>${l}</span></div>`).join('<i></i>')}</div>`;
+  const head=`<h3 style="margin-bottom:2px">Inscrire mon équipe</h3><div class="muted" style="margin-bottom:10px">${esc(T.name)} · ${fmtDate(T.date)}</div>${dots}`;
+  let body="";
+  if(st0===1){
+    body=`<label>Nom de l'équipe</label><input id="rgT" placeholder="Ex : Les Gardois" maxlength="30" value="${esc(RG.name)}" onkeydown="if(event.key==='Enter')rgNext()">
+      <label>Capitaine</label>
+      ${mp?`<div class="rg-me">${avatarHTML(mp,34)}<b>${esc(cleanN(mp))}</b><span class="tag ok">ta fiche</span></div>`
+        :`<div class="muted" style="font-size:12px;margin-bottom:4px">Tu n'as pas encore de fiche joueur : indique ton identité.</div>${npFields("rgMe",RG.me||splitFull(FBUSER.displayName||""))}<div class="row reg-slot"><select id="rgMeG"><option value="H" ${RG.me?.g!=="F"?"selected":""}>Homme</option><option value="F" ${RG.me?.g==="F"?"selected":""}>Femme</option></select></div>`}
+      <div class="row" style="margin-top:14px"><button class="btn" onclick="rgNext()">Suivant →</button><button class="btn sec" onclick="closeModal()">Annuler</button></div>`;
+  }else if(st0===2){
+    const n=RG.sel.length;
+    body=`<div class="muted" style="margin-bottom:6px">Choisis <b style="color:var(--txt)">2 ou 3 coéquipiers</b> (le 3e est remplaçant). Seuls les joueurs qui ont une fiche peuvent être ajoutés.</div>
+      <div class="rg-chips">${mp?`<span class="rg-chip me">${avatarHTML(mp,24)}${esc(cleanN(mp))} <small>cap.</small></span>`:`<span class="rg-chip me">👤 Toi <small>cap.</small></span>`}
+        ${RG.sel.map(id=>`<span class="rg-chip" onclick="rgToggle('${id}')">${avatarHTML(id,24)}${esc(cleanN(id))} <b>×</b></span>`).join("")}
+        ${Array.from({length:Math.max(0,2-n)},()=>`<span class="rg-chip empty">+ coéquipier</span>`).join("")}</div>
+      <input id="rgQ" placeholder="🔍 Rechercher un joueur (prénom, nom, pseudo)…" value="${esc(RG.q)}" oninput="RG.q=this.value;rgList()" autocomplete="off" style="margin-top:8px">
+      <div id="rgL" class="rg-list"></div>
+      <div class="muted" style="font-size:12px;margin-top:6px">Un coéquipier n'apparaît pas ? Il doit d'abord avoir joué une fois, ou demander à l'organisateur de lui créer sa fiche.</div>
+      <div class="row" style="margin-top:12px"><button class="btn sec" onclick="RG.step=1;rgDraw()">← Retour</button><button class="btn" ${n<2?"disabled":""} onclick="RG.step=3;rgDraw()">Suivant →</button></div>`;
+  }else{
+    const roster=[mp?{n:cleanN(mp),id:mp}:{n:(RG.me.first+" "+RG.me.last)},...RG.sel.map(id=>({n:cleanN(id),id}))];
+    body=`<div class="rg-recap"><div class="rg-tn">${esc(RG.name)}</div>
+        ${roster.map((r,i)=>`<div class="rg-row">${r.id?avatarHTML(r.id,34):`<span class="rg-av">👤</span>`}<span>${esc(r.n)}</span>${i===0?`<span class="tag">capitaine</span>`:i===3?`<span class="tag">remplaçant</span>`:""}</div>`).join("")}</div>
+      ${P?`<div class="note" style="margin-top:10px">💶 ${eur(P)} × ${roster.length} joueurs = <b>${eur(P*roster.length)}</b>, à régler à l'organisateur. L'équipe est validée une fois l'inscription acceptée.</div>`:`<div class="muted" style="margin-top:10px">L'équipe sera validée par l'organisateur.</div>`}
+      <div class="row" style="margin-top:14px"><button class="btn sec" onclick="RG.step=2;rgDraw()">← Retour</button><button class="btn" onclick="sendReg('${RG.tid}')">✅ Envoyer l'inscription</button></div>`;
+  }
+  modal(`<div class="rg">${head}${body}</div>`);
+  if(st0===1) setTimeout(()=>document.getElementById("rgT")?.focus(),50);
+  if(st0===2) rgList();
+}
+function rgNext(){
+  const name=(document.getElementById("rgT")?.value||"").trim(); if(!name) return toast("Donne un nom à ton équipe");
+  RG.name=name;
+  if(!myPid()){const v=k=>(document.getElementById("rgMe"+k)?.value||"").trim();const first=capF(v("F")),last=capF(v("L")),nick=v("K");
+    if(!first||!last) return toast("Ton prénom et ton nom sont obligatoires");
+    RG.me={first,last,nick,g:document.getElementById("rgMeG").value}}
+  RG.step=2; rgDraw();
+}
+function rgList(){
+  const el=document.getElementById("rgL"); if(!el) return;
+  const T=tournaments[RG.tid], mp=myPid(), taken=rgTaken(T), q=normName(RG.q||"");
+  let ids=Object.keys(players).filter(id=>id!==mp&&!players[id].hidden);
+  if(q) ids=ids.filter(id=>{const p=players[id];return normName(pFull(p)+" "+(p.nick||"")+" "+(p.name||"")).includes(q)});
+  const score=id=>(RG.sel.includes(id)?-1e9:0)-(st[id]?.gamesAll||0);
+  ids.sort((a,b)=>score(a)-score(b)||cleanN(a).localeCompare(cleanN(b)));
+  const full=RG.sel.length>=3, shown=ids.slice(0,q?40:25);
+  el.innerHTML=shown.length?shown.map(id=>{const on=RG.sel.includes(id),busy=taken.has(id)&&!on,p=players[id];
+      return `<div class="rg-it ${on?"on":""} ${busy||(full&&!on)?"off":""}" ${busy?"":`onclick="rgToggle('${id}')"`}>${avatarHTML(id,32)}
+        <div class="rg-nm"><b>${esc(pFull(p))}</b>${p.nick?`<small>${esc(p.nick)}</small>`:""}</div>
+        <span class="rg-ck">${busy?`<small>déjà inscrit</small>`:on?"✓":"+"}</span></div>`}).join("")+(ids.length>shown.length?`<div class="muted" style="padding:8px;font-size:12px">${ids.length-shown.length} autres… affine ta recherche</div>`:"")
+    :`<div class="muted" style="padding:10px">Aucun joueur trouvé pour « ${esc(RG.q)} ».</div>`;
+}
+function rgToggle(id){
+  const i=RG.sel.indexOf(id);
+  if(i>=0) RG.sel.splice(i,1);
+  else{if(RG.sel.length>=3) return toast("3 coéquipiers maximum");RG.sel.push(id)}
+  const q=RG.q; rgDraw(); const inp=document.getElementById("rgQ"); if(inp&&q){inp.focus();inp.setSelectionRange(q.length,q.length)}
 }
 const findPid=name=>{const n=normName(name);let m=Object.keys(players).filter(id=>normName(pFull(players[id]))===n);if(!m.length)m=Object.keys(players).filter(id=>normName(players[id].name)===n);return m.length===1?m[0]:""};
 async function sendReg(tid){
   const T=tournaments[tid], mp=myPid();
-  const name=document.getElementById("rgT").value.trim(); if(!name) return toast("Nom d'équipe requis");
+  if(!RG||RG.tid!==tid||!RG.name) return;
   const list=[];
   if(mp) list.push({name:cleanN(mp),g:players[mp].g||"H",pid:mp,uid:FBUSER.uid});
-  else{const v=s=>(document.getElementById("rgMe"+s)?.value||"").trim();const first=capF(v("F")),last=capF(v("L")),nick=v("K");if(!first||!last)return toast("Ton prénom et ton nom sont obligatoires");
-    const pid=findPid(first+" "+last);list.push({name:first+" "+last,first,last,...(nick?{nick}:{}),g:pid?players[pid].g:document.getElementById("rgMeG").value,uid:FBUSER.uid,...(pid&&!players[pid].uid?{pid}:{})})}
-  for(const i of [1,2,3]){const n=document.getElementById("rgN"+i).value.trim().replace(/\s+/g," ");if(!n)continue;const pid=findPid(n);
-    if(!pid&&n.split(" ").length<2)return toast(`« ${n} » : indique le prénom ET le nom`,3500);
-    list.push({name:pid?pFull(players[pid]):n,...(pid?{pid}:splitFull(n)),g:pid?players[pid].g:document.getElementById("rgG"+i).value})}
+  else{const {first,last,nick,g}=RG.me;const pid=findPid(first+" "+last);
+    list.push({name:first+" "+last,first,last,...(nick?{nick}:{}),g:pid?players[pid].g:g,uid:FBUSER.uid,...(pid&&!players[pid].uid?{pid}:{})})}
+  RG.sel.forEach(id=>list.push({name:pFull(players[id]),pid:id,g:players[id].g||"H"}));
   if(list.length<3) return toast("Il faut au moins 3 joueurs");
-  const keys=list.map(p=>normName(p.name)); if(new Set(keys).size!==keys.length) return toast("Un joueur apparaît deux fois");
-  const taken=list.find(p=>p.pid&&(T.teams||[]).some(t=>t.roster.includes(p.pid)));
+  const taken=list.find(p=>p.pid&&rgTaken(T).has(p.pid));
   if(taken) return toast(`${taken.name} est déjà inscrit dans une autre équipe`,4000);
   const id=uid();
-  const doc={tid,tname:T.name,name,captain:FBUSER.uid,email:FBUSER.email||"",players:list,status:"pending",createdAt:Date.now()};
-  MYREGS[id]=doc; closeModal(); scheduleRender();
+  const doc={tid,tname:T.name,name:RG.name,captain:FBUSER.uid,email:FBUSER.email||"",players:list,status:"pending",createdAt:Date.now()};
+  MYREGS[id]=doc; RG=null; closeModal(); scheduleRender();
   if(await write("registrations/"+id,()=>DB.doc("registrations/"+id).set(doc))) toast("Inscription envoyée ✅",3500);
   else{delete MYREGS[id];scheduleRender()}
 }
@@ -2923,6 +3038,9 @@ ${[[30,128,-30],[26,104,-10],[30,80,10],[170,128,30],[174,104,10],[170,80,-10]].
     x5:["Exploits","En feu",u=>BG.dark(O),`<path d="M 100 14 Q 120 44 136 52 Q 132 32 146 22 Q 160 58 164 86 Q 172 130 140 160 Q 120 180 100 180 Q 80 180 60 160 Q 28 130 36 86 Q 40 58 56 40 Q 62 62 72 62 Q 74 34 100 14 Z" fill="#ef4444" ${sw}/>
 <path d="M 100 50 Q 114 72 126 80 Q 130 66 138 60 Q 148 92 142 124 Q 132 160 100 164 Q 68 160 58 124 Q 52 96 64 80 Q 72 92 80 90 Q 80 66 100 50 Z" fill="${O}"/><path d="M 100 92 Q 110 106 118 112 Q 128 136 100 152 Q 72 136 82 112 Q 92 106 100 92 Z" fill="${G}"/>
 <text x="100" y="146" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="46" fill="#fff" stroke="${K}" stroke-width="4" paint-order="stroke">5</text>`],
+    x5b:["Exploits","Brûlant",u=>BG.dark(O),`<path d="M 100 14 Q 120 44 136 52 Q 132 32 146 22 Q 160 58 164 86 Q 172 130 140 160 Q 120 180 100 180 Q 80 180 60 160 Q 28 130 36 86 Q 40 58 56 40 Q 62 62 72 62 Q 74 34 100 14 Z" fill="#ef4444" ${sw}/>
+<path d="M 100 50 Q 114 72 126 80 Q 130 66 138 60 Q 148 92 142 124 Q 132 160 100 164 Q 68 160 58 124 Q 52 96 64 80 Q 72 92 80 90 Q 80 66 100 50 Z" fill="${O}"/><path d="M 100 92 Q 110 106 118 112 Q 128 136 100 152 Q 72 136 82 112 Q 92 106 100 92 Z" fill="${G}"/>
+<text x="100" y="146" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="46" fill="#fff" stroke="${K}" stroke-width="4" paint-order="stroke">7</text>`],
     x6:["Exploits","Inarrêtable",u=>BG.dots(u,"#172554","#7ab0ff"),`<path d="M 30 30 L 92 92 M 46 20 L 104 80 M 20 50 L 80 108" stroke="#7ab0ff" stroke-width="8" stroke-linecap="round" opacity=".6"/>
 <path d="M 100 30 Q 122 60 140 66 Q 136 46 150 36 Q 166 70 168 100 Q 172 146 132 168 Q 100 184 70 168 Q 30 146 36 104 Q 40 74 58 56 Q 64 78 76 78 Q 76 50 100 30 Z" fill="#1d4ed8" ${sw}/><path d="M 102 66 Q 116 86 130 94 Q 140 120 128 146 Q 112 166 90 160 Q 62 150 66 120 Q 72 104 84 98 Q 90 82 102 66 Z" fill="#38bdf8"/><path d="M 100 108 Q 116 120 118 136 Q 116 152 100 154 Q 82 150 84 134 Q 88 120 100 108 Z" fill="#e0f2fe"/>
 <text x="102" y="150" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="40" fill="#fff" stroke="${K}" stroke-width="4" paint-order="stroke">10</text>`],
@@ -3017,7 +3135,7 @@ const ACH=[
   {k:"third",ico:"x3",n:"Sur le podium",d:"Finir 3e d'un tournoi",t:s=>s.podAll[2]>=1},
   {k:"ko",ico:"x4",n:"Phase finale",d:"Sortir des poules d'un tournoi",t:s=>(s.log||[]).some(l=>l.stage==="bracket")},
   {k:"s5",ico:"x5",n:"En feu",d:"5 victoires d'affilée",t:s=>bestStreak(s)>=5},
-  {k:"s7",ico:"x5",noIco:true,n:"Brûlant",d:"7 victoires d'affilée",t:s=>bestStreak(s)>=7},
+  {k:"s7",ico:"x5b",n:"Brûlant",d:"7 victoires d'affilée",t:s=>bestStreak(s)>=7},
   {k:"s10",ico:"x6",n:"Inarrêtable",d:"10 victoires d'affilée",t:s=>bestStreak(s)>=10},
   {k:"upset",ico:"x7",n:"Exploit",d:"Battre une équipe largement favorite (moins de 25 % de chances)",t:s=>(s.log||[]).some(l=>l.won&&l.E<.25)},
   {k:"crush",ico:"x8",n:"Rouleau compresseur",d:"Gagner un match avec 10 points d'écart ou plus (sur un match à 21)",t:s=>(s.log||[]).some(l=>l.won&&(l.me-l.op)*21/(l.lim||21)>=10)},
@@ -3051,10 +3169,21 @@ const reqOf=x=>typeof x==="number"?{lvl:x}:(x||{lvl:1});
 const reqOk=(r,lvl,ach)=>r.admin?false:r.ach?ach.has(r.ach):lvl>=(r.lvl||1);
 const reqTxt=r=>r.admin?"Réservé à l'administrateur 👑":r.ach?`Exploit « ${ACH_BY[r.ach].n} » : ${ACH_BY[r.ach].d.toLowerCase()}`:`Niveau ${r.lvl}`;
 const reqTag=r=>r.admin?"👑":r.ach?"🏅":String(r.lvl);
+/* Popup d'un exploit : badge en grand, condition, et ce qu'il débloque */
+function achPop(id,k){
+  const a=ACH_BY[k]; if(!a) return; const got=achOf(id).has(k), me=myPid&&myPid()===id;
+  const frs=FRAMES.filter(f=>f.ach===k);
+  modal(`<div class="achp ${got?"on":""}"><div class="achp-i">${ICON_AV.svg(a.ico,"hp"+(++avN),0)}</div>
+    <div class="achp-n">${esc(a.n)}</div>
+    <div class="achp-s">${got?"✅ Débloqué":"🔒 Pas encore débloqué"}</div>
+    <div class="achp-d"><span class="muted">${got?"Obtenu en :":"À débloquer en :"}</span><br><b>${esc(a.d)}</b></div>
+    <div class="achp-r">🎁 Récompense : icône d'avatar « ${esc(a.n)} »${frs.length?` + contour ${frs.map(f=>`« ${esc(f.n)} »`).join(", ")}`:""}${got&&me?`<br><span class="muted">À choisir dans « Mon image de profil ».</span>`:""}</div>
+    <button class="btn" style="width:100%;margin-top:14px" onclick="closeModal()">OK</button></div>`);
+}
 function achCardHTML(id){
   const s=st[id]; if(!s||!s.gamesAll) return ""; const got=achOf(id);
   return `<div class="card"><h3>🏅 Exploits <span class="muted" style="font-weight:400;font-size:13px;text-transform:none">${got.size}/${ACH.length}</span></h3>
-  <div class="ach-grid">${ACH.map(a=>`<button class="ach ${got.has(a.k)?"on":""}" onclick="toast('${got.has(a.k)?"✅ ":"🔒 "}${esc(a.n).replace(/'/g,"\\'")} : ${esc(a.d).replace(/'/g,"\\'")}',3500)"><span class="ach-i">${ICON_AV.svg(a.ico,"h"+(++avN),0)}</span><small>${esc(a.n)}</small></button>`).join("")}</div>
+  <div class="ach-grid">${ACH.map(a=>`<button class="ach ${got.has(a.k)?"on":""}" onclick="achPop('${id}','${a.k}')"><span class="ach-i">${ICON_AV.svg(a.ico,"h"+(++avN),0)}</span><small>${esc(a.n)}</small></button>`).join("")}</div>
   <div class="muted" style="font-size:12px;margin-top:6px">Chaque exploit débloque une icône spéciale, certains aussi un contour.</div></div>`;
 }
 
@@ -3831,7 +3960,7 @@ function mAddPresent(){
   <input id="apQ" placeholder="🔎 Rechercher un joueur…" autocomplete="off" oninput="const q=normName(this.value);let n=0;document.querySelectorAll('#apChips .ss-chip').forEach(c=>{const v=c.dataset.n.includes(q);c.style.display=v?'':'none';n+=v});document.getElementById('apNone').style.display=n?'none':''">
   <div class="ss-chips" id="apChips" style="max-height:44vh">${ids.map(id=>`<button class="ss-chip ap-chip" data-id="${id}" data-n="${esc(normName(players[id].name+" "+pFull(players[id])+" "+pCall(id)))}" onclick="this.classList.toggle('pres');document.getElementById('apCnt').textContent=document.querySelectorAll('#apChips .pres').length">${avatarHTML(id,22)}<span>${esc(pCall(id))}</span></button>`).join("")}</div>
   <div id="apNone" class="muted" style="display:${ids.length?"none":""};margin-top:8px">${ids.length?"Aucun joueur trouvé.":"Tous les joueurs sont déjà dans la session."}</div>
-  <details style="margin-top:10px"><summary class="muted" style="cursor:pointer">Joueur pas encore inscrit sur le site ?</summary>${npFields("apN")}<div class="row" style="margin-top:6px"><select id="apG"><option value="H">Homme</option><option value="F">Femme</option></select><button class="btn sm sec" style="flex:none" onclick="addPresentNew()">Créer et ajouter</button></div></details>
+  <details class="np-d"><summary>➕ Joueur absent de la liste ?</summary><div class="card" style="margin-top:8px;padding:10px">${npFields("apN")}<div class="row" style="margin-top:6px"><select id="apG"><option value="H">Homme</option><option value="F">Femme</option></select><button class="btn sm" style="flex:none" onclick="addPresentNew()">Créer et ajouter</button></div></div></details>
   <div class="row" style="margin-top:14px"><button class="btn" onclick="saveAddPresent()">Ajouter</button><button class="btn sec" onclick="closeModal()">Annuler</button></div>`);
   setTimeout(()=>document.getElementById("apQ")?.focus(),60);
 }
