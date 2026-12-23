@@ -575,8 +575,8 @@ body.sp-dragging .sp-door{border-color:#e74c3c;background:rgba(231,76,60,.08);tr
 .avr.fr-f10 .fx.spk{background:radial-gradient(circle,#fff 30%,#f5d0fe 55%,#ffcf3f)}
 .fr-f10.frx{box-shadow:0 0 16px #ffcf3f,0 0 34px rgba(168,85,247,.75),0 3px 7px rgba(0,0,0,.6),inset 0 2px 1px #fff}
 /* Écusson d'exploit (bas droite de l'avatar) */
-.fx.ecu{z-index:7;right:-5%;bottom:-3%;width:34%;height:34%;border-radius:50%;background:#141210;box-shadow:0 0 0 1.5px #141210,0 0 0 3px #ffcf3f,0 2px 4px rgba(0,0,0,.6)}
-.fx.ecu svg{display:block;width:100%;height:100%}
+.fx.ecu{z-index:7;right:-3%;bottom:0;width:31%;height:31%;border-radius:50%;overflow:hidden;background:#141210;box-shadow:0 0 0 1.5px #141210,0 0 0 3px #ffcf3f,0 2px 4px rgba(0,0,0,.6)}
+.fx.ecu svg{display:block;width:112%;height:112%;margin:-6%;border-radius:50%}
 .fx.ecu.t1{box-shadow:0 0 0 1.5px #141210,0 0 0 3px #cd7f32,0 2px 4px rgba(0,0,0,.6)}.fx.ecu.t2{box-shadow:0 0 0 1.5px #141210,0 0 0 3px #e5e7eb,0 2px 4px rgba(0,0,0,.6)}.fx.ecu.t3{box-shadow:0 0 0 1.5px #141210,0 0 0 3px #ffcf3f,0 0 8px rgba(255,207,63,.9),0 2px 4px rgba(0,0,0,.6)}
 .ptitle{font:700 12px Inter,sans-serif;color:var(--gold,#ffcf3f);letter-spacing:.3px;margin:2px 0 6px;text-transform:uppercase}
 .vit{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:4px}
@@ -3257,7 +3257,10 @@ const frameB=fr=>fr==="f14"?.14:fr==="f10"?.12:["f5","f6","f7","f8","f9"].includ
 const bestFrame=lvl=>{let b="f0";FRAMES.forEach(f=>{if(!f.admin&&lvl>=f.lvl)b=f.k});return b};
 /* Contour « staff » en plus du contour de niveau : organisateur / marqueur (réglé par l'admin sur la fiche joueur) */
 const STAFF={org:{n:"Organisateur",t:"ORGA"},mq:{n:"Marqueur",t:"MARQUEUR"}};
-function staffOf(id){const p=players[id];if(!p)return "";if(p.staff)return STAFF[p.staff]?p.staff:"";return (AVATARS[id]||{}).fr==="f14"?"org":""}
+function staffOf(id){const p=players[id];if(!p)return "";if(p.staff)return STAFF[p.staff]?p.staff:"";
+  /* automatique : rôle du compte lié à la fiche (admin → organisateur, marqueur → marqueur) */
+  const R=(typeof ROLES!=="undefined"&&ROLES)||cfg().roles||{},r=p.uid?R[p.uid]:"";if(r==="admin")return "org";if(r==="marqueur")return "mq";
+  return (AVATARS[id]||{}).fr==="f14"?"org":""}
 /* Anneaux staff dessinés en SVG (design Gemini) — viewBox 140 : l'avatar occupe le cercle r=50 au centre */
 function staffSVG(sf,txt){const u="sg"+(++avN),K="#141210";
   if(sf==="org"){
